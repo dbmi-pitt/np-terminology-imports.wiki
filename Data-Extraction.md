@@ -11,16 +11,14 @@ The standardized natural products vocabulary will support several use cases -
 # Overview of string mapping and vocabulary construction
 
 1. Obtain list of substances from the [FDA UNII files](https://precision.fda.gov/uniisearch/archive%C2%A0). Substances in UNII list correspond to structurally diverse substances UUIDs in the Global Substance Registration System (GSRS).
-2. [Natural products (NP) and NP constituents are extracted from GSRS](https://github.com/rkboyce/NaPDI-pv/wiki/Natural-product-string-mapping#notes-about-natural-products-in-the-fda-substance-registration-system-srs).
-3. [NP common names manually curated from GSRS and Health Canada](https://github.com/rkboyce/NaPDI-pv/wiki/Natural-product-string-mapping#common-names-acquisition-through-health-canada).
-4. [NP spelling variations mapped from FAERS original drug strings to natural product names](https://github.com/rkboyce/NaPDI-pv/wiki/Natural-product-string-mapping#reference-set-for-faers-np-strings) (manually and automatically).
-5. [Create OMOP/OHDSI standard vocabulary with new 'napdi' concepts](https://github.com/rkboyce/NaPDI-pv/wiki/Natural-product-string-mapping#add-to-omop-concept-table-for-standardization).
-6. [NP vocabulary concepts are mapped to RxNorm concepts used in FAERS](https://github.com/rkboyce/NaPDI-pv/wiki/Natural-product-string-mapping#rxnorm-mappings).
-7. (Update 2023) - [New FAERS 'HERBALS\' strings added to vocabulary after manual mapping](https://github.com/rkboyce/NaPDI-pv/wiki/Natural-product-string-mapping#update-2023-herbals-strings-mappings).
-8. (Update 2023) - [Combination products included in vocabulary and mapped to preferred NP terms](https://github.com/rkboyce/NaPDI-pv/wiki/Natural-product-string-mapping#adding-combination-products).
-9. [Use vocabulary to generate signals for natural product reports](https://github.com/rkboyce/NaPDI-pv/wiki/Natural-product-string-mapping#generating-signals-for-nps-at-the-ptllt-level). 
-10. [Concepts and relationships in latest vocabulary version](https://github.com/rkboyce/NaPDI-pv/wiki/Natural-product-string-mapping#vocabulary-version-april-2023-relationships-and-concept-classes)
-11. [Notes on WHO-Drug dictionary and comparison with NaPDI vocabulary (see vigibase_etl wiki)](https://github.com/rkboyce/vigibase_etl/wiki/WHO-Drug-Dictionary-(WHO%E2%80%90DDX)).
+2. Natural products (NP) and NP constituents are extracted from GSRS
+3. NP common names manually curated from GSRS and Health Canada
+4. NP spelling variations mapped from FAERS original drug strings to natural product names (manually and automatically).
+5. Create OMOP/OHDSI standard vocabulary with new 'napdi' concepts
+6. NP vocabulary concepts are mapped to RxNorm concepts used in FAERS
+7. (Update 2023) - New FAERS 'HERBALS\' strings added to vocabulary after manual mapping
+8. (Update 2023) - Combination products included in vocabulary and mapped to preferred NP terms
+9. Concepts and relationships in latest vocabulary version
 
 ## Notes about Natural products in the FDA Substance Registration System (SRS) 
 
