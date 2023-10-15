@@ -1,6 +1,6 @@
 ## DDL to create and load vocabulary tables in the OMOP standard vocabulary
 
-**All vocabulary tables with natural products vocabulary can be found here - [Vocabulary Tables](#). Use the following DDL code to create the tables in your vocabulary (if they do not exist).**
+**All vocabulary tables with natural products vocabulary can be found here - [Vocabulary Tables](https://github.com/dbmi-pitt/np-terminology-imports/tree/main/Vocabulary-tables). Use the following DDL code to create the tables in your vocabulary (if they do not exist).**
 ```
 -- staging_vocabulary.concept definition
 -- Drop table
