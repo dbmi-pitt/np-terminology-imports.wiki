@@ -99,7 +99,7 @@ alter table staging_vocabulary.source_to_concept_map ALTER CONSTRAINT "fpk_sourc
 
 3) log into the database in an admin role and drop all prior NAPDI vocabulary concepts, relationships, and concept relationship mappings (see above)
 
-4) run the SQL script napdi_np_vocab_workflow_feb2022.sql
+4) run the latest SQL script from [source folder](https://github.com/dbmi-pitt/np-terminology-imports/tree/main/src)
 
 5) test that the vocabulary is working and makes sense using queries like the following:
 
